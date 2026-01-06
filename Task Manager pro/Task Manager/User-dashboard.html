@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard - Task Manager</title>
+    <link rel="stylesheet" href="User-dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- User Header -->
+    <header class="user-header">
+        <div class="header-content">
+            <div class="logo">
+                <h1><i class="fas fa-tasks"></i> Task Manager</h1>
+            </div>
+            
+            <div class="user-info">
+                <div class="user-avatar" id="user-avatar">U</div>
+                <div>
+                    <div id="user-name">Loading...</div>
+                    <div class="user-role">Member</div>
+                </div>
+                <button class="logout-btn" id="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- User Container -->
+    <div class="user-container">
+        <!-- Welcome Section -->
+        <div class="welcome-section">
+            <h2>Welcome, <span id="welcome-name">User</span>!</h2>
+            <p>Manage your tasks efficiently with our task manager</p>
+        </div>
+
+        <!-- Quick Stats -->
+        <div class="quick-stats">
+            <div class="stat-card">
+                <div class="stat-icon total"><i class="fas fa-list-alt"></i></div>
+                <div class="stat-number" id="user-total-tasks">0</div>
+                <div class="stat-label">Total Tasks</div>
+            </div>
+            
+            <div class="stat-card">
+                <div class="stat-icon completed"><i class="fas fa-check-circle"></i></div>
+                <div class="stat-number" id="user-completed-tasks">0</div>
+                <div class="stat-label">Completed</div>
+            </div>
+            
+            <div class="stat-card">
+                <div class="stat-icon pending"><i class="fas fa-clock"></i></div>
+                <div class="stat-number" id="user-pending-tasks">0</div>
+                <div class="stat-label">Pending</div>
+            </div>
+        </div>
+
+        <!-- Task Management Section -->
+        <div class="task-management">
+            <!-- Add Task Form -->
+            <div class="add-task-section">
+                <h3><i class="fas fa-plus-circle"></i> Add New Task</h3>
+                <form class="add-task-form" id="add-task-form">
+                    <div class="form-group">
+                        <label for="task-title"><i class="fas fa-heading"></i> Task Title</label>
+                        <input type="text" id="task-title" placeholder="Enter task title..." required>
+                        <div class="error-message" id="title-error"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="task-description"><i class="fas fa-align-left"></i> Description</label>
+                        <textarea id="task-description" rows="3" placeholder="Enter task description..."></textarea>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-plus"></i> Add Task
+                        </button>
+                        <button type="button" class="btn-secondary" id="clear-form">
+                            <i class="fas fa-eraser"></i> Clear
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+
+            
+            <!-- Task List Section -->
+            <div class="task-list-section">
+                <div class="section-header">
+                    <h3><i class="fas fa-tasks"></i> Your Tasks</h3>
+                    <div class="task-filters">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="pending">Pending</button>
+                        <button class="filter-btn" data-filter="completed">Completed</button>
+                    </div>
+                </div>
+                
+                <div class="task-list" id="task-list">
+                    <!-- Tasks will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <!-- Edit Task Modal -->
+    <div class="modal-overlay" id="edit-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Edit Task</h3>
+                <button class="close-modal" id="close-edit-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label for="edit-title"><i class="fas fa-heading"></i> Task Title</label>
+                    <input type="text" id="edit-title" required>
+                    <div class="error-message" id="edit-title-error"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="edit-description"><i class="fas fa-align-left"></i> Description</label>
+                    <textarea id="edit-description" rows="3"></textarea>
+                </div>
+                
+                <div class="modal-actions">
+                    <button class="btn-primary" id="save-edit-btn">
+                        <i class="fas fa-save"></i> Save Changes
+                    </button>
+                    <button class="btn-secondary" id="cancel-edit-btn">
+                        <i class="fas fa-times"></i> Cancel
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="User-dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager Pro - Organize Your Work</title>
+    <link rel="stylesheet" href="Home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-tasks"></i>
+                <span>TaskManager<span class="logo-highlight">Pro</span></span>
+            </div>
+            
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            
+            <div class="nav-buttons">
+                <a href="Login.html" class="btn btn-outline">Login</a>
+                <a href="Register.html" class="btn btn-primary">Register</a>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="#home" class="mobile-nav-link active">Home</a>
+        <a href="#features" class="mobile-nav-link">Features</a>
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+        <div class="mobile-buttons">
+            <a href="Login.html" class="btn btn-outline">Login</a>
+            <a href="Register.html" class="btn btn-primary">Register</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Organize Your Tasks
+                    <span class="gradient-text">Smartly & Efficiently</span>
+                </h1>
+                <p class="hero-subtitle">
+                    The ultimate task management solution for teams and individuals. 
+                    Stay organized, boost productivity, and achieve your goals faster.
+                </p>
+                <div class="hero-buttons">
+                    <a href="Register.html" class="btn btn-primary btn-large">
+                        <i class="fas fa-rocket"></i> Get Started Free
+                    </a>
+                    <a href="#features" class="btn btn-secondary btn-large">
+                        <i class="fas fa-info-circle"></i> Learn More
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">10,000+</div>
+                        <div class="stat-label">Happy Users</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">500K+</div>
+                        <div class="stat-label">Tasks Managed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">99.9%</div>
+                        <div class="stat-label">Satisfaction</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="dashboard-preview">
+                    <div class="preview-card">
+                        <div class="preview-header">
+                            <h4><i class="fas fa-tasks"></i> Task Dashboard</h4>
+                        </div>
+                        <div class="preview-task-list">
+                            <div class="preview-task completed">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Design Homepage</span>
+                            </div>
+                            <div class="preview-task completed">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Fix Mobile Layout</span>
+                            </div>
+                            <div class="preview-task pending">
+                                <i class="fas fa-clock"></i>
+                                <span>Add Login System</span>
+                            </div>
+                            <div class="preview-task pending">
+                                <i class="fas fa-clock"></i>
+                                <span>Test Features</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Powerful Features</h2>
+                <p class="section-subtitle">Everything you need to manage tasks efficiently</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3 class="feature-title">Secure Login System</h3>
+                    <p class="feature-description">
+                        Separate dashboards for Admins and Users with appropriate permissions and controls.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="feature-title">Progress Tracking</h3>
+                    <p class="feature-description">
+                        Visual progress tracking with statistics and completion rates for better productivity insights.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <h3 class="feature-title">Smart Reminders</h3>
+                    <p class="feature-description">
+                        Get notified about pending tasks and deadlines to stay on top of your schedule.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="feature-title">Fully Responsive</h3>
+                    <p class="feature-description">
+                        Works perfectly on all devices - desktop, tablet, and mobile. Access your tasks anywhere.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3 class="feature-title">Local Storage</h3>
+                    <p class="feature-description">
+                        Your tasks are securely stored in browser storage and synced across sessions.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tags"></i>
+                    </div>
+                    <h3 class="feature-title">Task Categories</h3>
+                    <p class="feature-description">
+                        Organize tasks with categories and filters for better task management.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">How It Works</h2>
+                <p class="section-subtitle">Simple steps to manage your tasks</p>
+            </div>
+            
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+                    <h3 class="step-title">Create Account</h3>
+                    <p class="step-description">Sign up for free in less than 2 minutes</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <h3 class="step-title">Add Tasks</h3>
+                    <p class="step-description">Create tasks with titles and descriptions</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3 class="step-title">Track Progress</h3>
+                    <p class="step-description">Mark tasks as complete and track statistics</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3 class="step-title">Analyze Performance</h3>
+                    <p class="step-description">View completion rates and productivity insights</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About TaskManager Pro</h2>
+                    <p class="about-description">
+                        TaskManager Pro is a modern task management application designed to help 
+                        individuals and teams stay organized and productive. With a clean interface 
+                        and powerful features, managing tasks has never been easier.
+                    </p>
+                    <p class="about-description">
+                        Built with HTML, CSS, and JavaScript, our platform offers a seamless experience 
+                        across all devices without the need for downloads or installations.
+                    </p>
+                    <div class="about-stats">
+                        <div class="about-stat">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Free</div>
+                        </div>
+                        <div class="about-stat">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">Access</div>
+                        </div>
+                        <div class="about-stat">
+                            <div class="stat-number">100+</div>
+                            <div class="stat-label">Features</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <div class="about-illustration">
+                        <i class="fas fa-chart-pie"></i>
+                        <div class="chart-animation"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Users Say</h2>
+                <p class="section-subtitle">Join thousands of satisfied users</p>
+            </div>
+            
+            <div class="testimonials">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"The best task manager I've used! Simple, clean, and gets the job done efficiently."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SJ</div>
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>Project Manager @TechCorp</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"As an admin, I love the user management features. Makes team coordination easy."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MK</div>
+                        <div class="author-info">
+                            <h4>Michael Kumar</h4>
+                            <p>CTO @StartUpXYZ</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Perfect for freelancers! I can manage all my client projects in one place."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AP</div>
+                        <div class="author-info">
+                            <h4>Alex Parker</h4>
+                            <p>Freelance Developer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Get Organized?</h2>
+                <p class="cta-subtitle">
+                    Join thousands of users who are already boosting their productivity with TaskManager Pro.
+                </p>
+                <div class="cta-buttons">
+                    <a href="Register.html" class="btn btn-primary btn-large">
+                        <i class="fas fa-user-plus"></i> Sign Up Free
+                    </a>
+                    <a href="Login.html" class="btn btn-secondary btn-large">
+                        <i class="fas fa-sign-in-alt"></i> Login Now
+                    </a>
+                </div>
+                <p class="cta-note">No credit card required • Free forever for basic features</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-tasks"></i>
+                        <span>TaskManager<span class="logo-highlight">Pro</span></span>
+                    </div>
+                    <p class="footer-description">
+                        The simplest and most efficient way to manage your tasks and boost productivity.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="Login.html">Login</a></li>
+                        <li><a href="Register.html">Register</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Features</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Task Management</a></li>
+                        <li><a href="#">Progress Tracking</a></li>
+                        <li><a href="#">User Dashboard</a></li>
+                        <li><a href="#">Admin Panel</a></li>
+                        <li><a href="#">Responsive Design</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Contact Us</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i>minshaalsarwar@gmail.com</li>
+                        <li><i class="fas fa-phone"></i> +92 3704237076</li>
+                        <li><i class="fas fa-map-marker-alt"></i>Lahore , Punjab , Pakistan</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 TaskManager Pro. All rights reserved.</p>
+                <!-- <p>Made with <i class="fas fa-heart"></i> for better productivity</p> -->
+            </div>
+        </div>
+    </footer>
+
+    <script src="Home.js"></script>
+</body>
+</html>

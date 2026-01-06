@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Task Manager</title>
+    <link rel="stylesheet" href="Admin-dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Admin Header -->
+    <header class="admin-header">
+        <div class="header-content">
+            <div class="logo">
+                <h1><i class="fas fa-tasks"></i> Admin Dashboard</h1>
+            </div>
+            
+            <div class="user-info">
+                <div class="user-avatar" id="user-avatar">A</div>
+                <div>
+                    <div id="user-name">Loading...</div>
+                    <div class="user-role">Administrator</div>
+                </div>
+                <button class="logout-btn" id="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Admin Container -->
+    <div class="admin-container">
+        <!-- Statistics Cards -->
+        <div class="admin-stats">
+            <div class="stat-card">
+                <div class="stat-icon users"><i class="fas fa-users"></i></div>
+                <div class="stat-number" id="total-users">0</div>
+                <div class="stat-label">Total Users</div>
+            </div>
+            
+            <div class="stat-card">
+                <div class="stat-icon tasks"><i class="fas fa-tasks"></i></div>
+                <div class="stat-number" id="total-tasks">0</div>
+                <div class="stat-label">Total Tasks</div>
+            </div>
+            
+            <div class="stat-card">
+                <div class="stat-icon completed"><i class="fas fa-check-circle"></i></div>
+                <div class="stat-number" id="completed-tasks">0</div>
+                <div class="stat-label">Completed Tasks</div>
+            </div>
+            
+            <div class="stat-card">
+                <div class="stat-icon pending"><i class="fas fa-clock"></i></div>
+                <div class="stat-number" id="pending-tasks">0</div>
+                <div class="stat-label">Pending Tasks</div>
+            </div>
+        </div>
+
+        <!-- Admin Sections -->
+        <div class="admin-sections">
+            <!-- Users Management -->
+            <div class="section-card">
+                <div class="section-header">
+                    <h3><i class="fas fa-user-cog"></i> Users Management</h3>
+                </div>
+                <div class="section-body">
+                    <div class="search-box">
+                        <input type="text" id="user-search" placeholder="Search users...">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <ul class="user-list" id="user-list">
+                        <!-- Users will be loaded here -->
+                    </ul>
+                </div>
+            </div>
+
+            <!-- All Tasks -->
+            <div class="section-card">
+                <div class="section-header">
+                    <h3><i class="fas fa-clipboard-list"></i> All Tasks</h3>
+                </div>
+                <div class="section-body" id="all-tasks">
+                    <!-- All tasks will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Delete Confirmation Modal -->
+    <div class="modal-overlay" id="delete-modal">
+        <div class="modal-content">
+            <h3>Confirm Delete</h3>
+            <p id="delete-message">Are you sure you want to delete this user?</p>
+            <div class="modal-actions">
+                <button class="btn-admin btn-delete" id="confirm-delete">Delete</button>
+                <button class="btn-admin btn-cancel" id="cancel-delete">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="Admin-dashboard.js"></script>
+</body>
+</html>
